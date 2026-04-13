@@ -26,7 +26,7 @@ dev = [
     "pytest-cov>=4.0.0",
     "mypy>=1.5.0",
     "uv>=0.2.0",
-    "ipykernel>=6.0.0",
+    "ipykernel>=7.2.0",
     "watchdog>=6.0.0",
 ]
 logging = [
