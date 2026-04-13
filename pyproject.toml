@@ -13,7 +13,7 @@ license = {file = "LICENSE"}
 dependencies = [
     "logfire>=3.6.4",
     "pydantic>=2.0.0,<3.0.0",
-    "pydantic-ai>=0.0.31",
+    "pydantic-ai>=1.80.0",
     "pydantic-graph>=0.0.31",
     "python-dotenv>=1.0.1",
 ]
