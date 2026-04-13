@@ -15,7 +15,7 @@ dependencies = [
     "pydantic>=2.0.0,<3.0.0",
     "pydantic-ai>=0.0.31",
     "pydantic-graph>=0.0.31",
-    "python-dotenv>=1.0.1",
+    "python-dotenv>=1.2.2",
 ]
 
 [project.optional-dependencies]
